@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kids' Corner - Trend Setters</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #f1f3f6; }
+        header { background: #2874f0; color: white; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; font-weight: bold; }
+        .search { flex: 1; max-width: 600px; margin: 0 20px; }
+        .search input { width: 100%; padding: 12px; border: none; border-radius: 2px; }
+        .icons { display: flex; gap: 20px; }
+        nav { background: #fff; padding: 10px 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        nav a { margin: 0 15px; text-decoration: none; color: #333; font-weight: bold; }
+        nav a.home { color: #2874f0; }
+        .hero { background: linear-gradient(to right, #ffd700, #ff6b6b); color: white; text-align: center; padding: 60px 20px; }
+        .products { padding: 40px 20px; max-width: 1200px; margin: 0 auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .card img { width: 100%; height: 200px; object-fit: cover; }
+        .card h3 { padding: 10px; font-size: 16px; }
+        .card p { padding: 0 10px 10px; color: #666; }
+        .card form { padding: 10px; }
+        .card button { background: #ff9f00; color: white; border: none; padding: 10px; width: 100%; border-radius: 4px; cursor: pointer; }
+        footer { background: #232f3e; color: white; text-align: center; padding: 20px; }
+        @media (max-width: 768px) { .grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); } header { flex-direction: column; gap: 10px; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Trend Setters</div>
+        <div class="search">
+            <input type="search" placeholder="Fun search for kids stuff! 🎮">
+        </div>
+        <div class="icons">
+<a href="login.html" style="color: white; text-decoration: none;">Login</a>
+            <span>🛒 Cart</span>
+        </div>
+    </header>
+    <nav>
+        <a href="index.html" class="home">Home</a>
+        <a href="men.html">Men</a>
+        <a href="womens.html">Women</a>
+        <a href="kids.html">Kids</a>
+        <a href="offers.html">Offers 🔥</a>
+    </nav>
+    <section class="hero">
+        <h1>Kids' Corner</h1>
+        <p>Fun clothes, toys & essentials for your little ones</p>
+    </section>
+    <section class="products">
+        <h2>Top Kids' Picks</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="../images/cat.jpg" alt="Kids T-Shirt">
+                <h3>Kids T-Shirt</h3>
+                <p>₹399 <span style="text-decoration: line-through;">₹499</span></p>
+                <form><button type="submit">Add to Cart</button></form>
+            </div>
+            <div class="card">
+                <img src="../images/monkey.jpg" alt="Toy Car">
+                <h3>Toy Car</h3>
+                <p>₹599</p>
+                <form><button type="submit">Add to Cart</button></form>
+            </div>
+            <div class="card">
+                <img src="../images/cat.jpg" alt="Dress">
+                <h3>Party Dress</h3>
+                <p>₹699</p>
+                <form><button type="submit">Add to Cart</button></form>
+            </div>
+            <div class="card">
+                <img src="../images/monkey.jpg" alt="Sneakers">
+                <h3>Kids Sneakers</h3>
+                <p>₹799</p>
+                <form><button type="submit">Add to Cart</button></form>
+            </div>
+            <div class="card">
+                <img src="../images/cat.jpg" alt="Backpack">
+                <h3>School Backpack</h3>
+                <p>₹899</p>
+                <form><button type="submit">Add to Cart</button></form>
+            </div>
+            <div class="card">
+                <img src="../images/monkey.jpg" alt="Doll">
+                <h3>Doll Toy</h3>
+                <p>₹499</p>
+                <form><button type="submit">Add to Cart</button></form>
+            </div>
+            <div class="card">
+                <img src="../images/cat.jpg" alt="Jeans">
+                <h3>Kids Jeans</h3>
+                <p>₹649</p>
+                <form><button type="submit">Add to Cart</button></form>
+            </div>
+            <div class="card">
+                <img src="../images/monkey.jpg" alt="Puzzle">
+                <h3>Puzzle Game</h3>
+                <p>₹299</p>
+                <form><button type="submit">Add to Cart</button></form>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2024 Flipkart Clone. All rights reserved. | <a href="index.html" style="color: #ccc;">Home</a></p>
+    </footer>
+</body>
+</html>
+
